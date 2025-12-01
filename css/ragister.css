@@ -1,0 +1,65 @@
+.ragister-on{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+ .ragister-body{
+
+
+    box-shadow: 1px 1px 1px black;
+
+} 
+.date-select {
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+    margin-top: 20px;
+}
+
+.date-select select {
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 2px solid #1877f2;
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+    background-color: #fff;
+    color: #1c1e21;
+    transition: all 0.3s ease;
+}
+.ragister-head{
+    font-size: 35px;
+}
+.ragister-body h2{
+    font-size: 30px;
+}
+.ragister-body h3{
+    font-size: 25px;
+}
+#input-feid{
+    border: 3px solid #166FE5;
+    border-radius: 20px;
+}
+#input-feid:hover{
+    border: 3px solid #166FE5;
+}.prar {
+    max-width: 600px;           /* Paragraph ki width limit */
+    margin: 20px auto;          /* Center aligned horizontally */
+    padding: 20px;              /* Andar ki space */
+    background-color: #f0f2f5;  /* Light gray background */
+    border-radius: 15px;        /* Rounded corners */
+    font-size: 16px;            /* Text size */
+    line-height: 1.6;           /* Better readability */
+    color: #1c1e21;             /* Text color */
+    text-align: justify;         /* Paragraph aligned both sides */
+    transition: all 0.3s ease;  /* Smooth hover effect */
+}
+
+/* Optional: Hover effect to highlight */
+.prar:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transform: translateY(-2px); /* Slight lift */
+    background-color: #e4e6eb;  /* Slightly darker background */
+}

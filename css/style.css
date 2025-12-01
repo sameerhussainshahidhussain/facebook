@@ -1,0 +1,408 @@
+body {
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+.login-on{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+margin-top: 200px;
+margin-bottom: 300px;
+margin-left: 200px;
+margin-right: 200px;
+}
+.login-head {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #1c1e21;
+}
+
+.login-head h1 {
+    font-size: 56px;
+    color: #1877f2;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+    text-shadow: 0 0 15px rgba(24, 119, 242, 0.2);
+}
+.login-head p {
+    font-size: 18px;
+    color: #606770;
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+.login-body{
+    margin-top: -70px;
+    display: flex;
+    flex-direction: column;
+    background-color: #e0dada;
+    box-shadow: 1px 1px 1px 1PX gray;
+    width: 350px;
+    height: 350px;
+    align-items: center;
+    margin-left: 10px;
+padding: 1px 1px 1px 1px;
+}
+#input-fild{
+    margin-top: 15px;
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    height: 20px;
+    width: 300px;
+
+}
+#inputfeild{
+    margin-top: 15px;
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    width: 300px;
+    height: 20px;
+
+}
+
+
+.btn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.btn-login{
+    width: 300px;
+   margin-top: 15px;
+   height: 30px;
+    background-color: #1877f2;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  
+}
+.btn-login:hover{
+    transform: scale(1.05);
+    background-color: #166FE5;
+    color: #f0f8ff;
+    /* box-shadow: 0 0 20px 4px rgba(24, 119, 242, 0.6) */
+}
+.btn p {
+     text-align: center;
+     color: #1877F2;
+     font-size: 20px;
+}
+.btn-create{
+background-color: rgb(84, 235, 84);
+font-size: 20px;
+text-align: center;
+height: 30px;
+color: white;
+border-radius: 20px;
+cursor: pointer;
+transition: all 0.3s ease;
+
+
+}
+.btn-create a{
+    cursor: pointer;
+transition: all 0.3s ease;
+color: white;
+text-decoration: none;
+}
+.btn-create:hover{
+    transform: scale(1.05);
+    color: #f0f8ff;
+    /* box-shadow: 0 0 20px 4px rgb(93, 255, 93) ; */
+}
+.btn-create a :hover{
+    transform: scale(1.05);
+    color: #f0f8ff;
+    /* box-shadow: 0 0 20px 4px rgb(93, 255, 93) ; */
+}
+@media(max-width:637px){
+    .login-on{
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+    margin-top: 0px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    }
+}
+@media(max-width:369px){
+    .btn-login{
+        width: 200px;
+       margin-top: 15px;
+       height: 30px;
+        background-color: #1877f2;
+        color: white;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      
+    }
+    .btn-create{
+        background-color: rgb(84, 235, 84);
+        font-size: 15px;
+        text-align: center;
+        height: 30px;
+        color: white;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        
+        
+ 
+    }
+    .login-body{
+        margin-top: -70px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 10px 10px 10px 10PX gray;
+        width: 250px;
+        height: 350px;
+        align-items: center;
+        border-radius: 20px;
+        margin-left: 10px;
+    padding: 1px 1px 1px 1px;
+    }
+    #input-fild{
+        margin-top: 15px;
+        text-align: center;
+        border-radius: 10px;
+        outline: none;
+        height: 20px;
+        width: 200px;
+    
+    }
+    #inputfeild{
+        margin-top: 15px;
+        text-align: center;
+        border-radius: 10px;
+        outline: none;
+        width: 200px;
+        height: 20px;
+    
+    }
+    .login-head h1 {
+        font-size: 56px;
+        color: #1877f2;
+        margin-bottom: 10px;
+        letter-spacing: -1px;
+        /* text-shadow: 0 0 15px rgba(24, 119, 242, 0.2); */
+    }
+    .login-head p {
+        font-size: 18px;
+        color: #606770;
+        max-width: 400px;
+        margin: 0 auto;
+        line-height: 1.5;
+    }
+}
+
+/* ragiater */
+.ragister-on{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+ .ragister-body{
+
+border-radius: 20px;
+    box-shadow: 10px 10px 10px 10px black;
+    padding: 10px 10px 10px;
+    width: 400PX;
+
+} 
+.date-select {
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+    margin-top: 20px;
+}
+
+.date-select select {
+    font-size: 16px;
+
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+    background-color: #fff;
+    color: #1c1e21;
+    transition: all 0.3s ease;
+}
+.ragister-head{
+    font-size: 35px;
+    color: #1877F2;
+}
+.ragister-body h2{
+    font-size: 30px;
+}
+.ragister-body h3{
+    font-size: 25px;
+}
+#input-feid{
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    height: 20px;
+}
+#input-fed{
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    height: 20px;
+}#input-fid{
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    height: 20px;
+}#inputfeid{
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    height: 20px;
+}
+.gender h3{
+    text-align: center;
+}
+#inpu{
+    margin-bottom: 20px;
+}
+.input-email{
+    display: flex;
+    flex-direction: column;
+
+}
+#inputfeid{
+    text-align: center;
+    border-radius: 10px;
+    outline: none;
+    height: 20px;
+    margin-top: 10px;
+}
+.para{
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    max-width: 600px;           
+    margin: 20px auto;          
+    padding: 20px;              
+     background-color: #f0f2f5; 
+    border-radius: 15px;        
+    font-size: 16px;            
+    line-height: 1.6;           
+     color: #1c1e21;            
+    text-align: start;        
+    transition: all 0.3s ease;  
+}
+.para p{
+    text-align: center;
+}
+@media(max-width:482px){
+    .ragister-body{
+
+        border-radius: 20px;
+            box-shadow: 10px 10px 10px 10px black;
+            padding: 10px 10px 10px;
+            width: 350PX;
+            height: 530px;
+            margin-bottom: 20px;
+        
+        } 
+        /* .date-select {
+            display: flex;
+            justify-content: center;
+            gap: 10px; 
+            margin-top: 20px;
+        }
+        
+        .date-select select {
+            padding: 4px 8px;
+            font-size: 16px;
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+            background-color: #fff;
+            color: #1c1e21;
+            transition: all 0.3s ease;
+        } */
+        .ragister-head{
+            font-size: 30px;
+            color: #1877F2;
+        }
+        .ragister-body h2{
+            font-size: 25px;
+        }
+        .ragister-body h3{
+            font-size: 16px;
+        }
+        #input-feid{
+            margin-top: 10px;
+            text-align: center;
+            border-radius: 10px;
+            outline: none;
+            height: 18px;
+        }
+        #input-fed{
+            margin-top: 10px;
+            text-align: center;
+            border-radius: 10px;
+            outline: none;
+            height: 18px;
+        }  #inputfeid{
+            margin-top: 10px;
+            text-align: center;
+            border-radius: 10px;
+            outline: none;
+            height: 18px;
+        }  #input-fid{
+            margin-top: 10px;
+            text-align: center;
+            border-radius: 10px;
+            outline: none;
+            height: 18px;
+        }
+        .gender h3{
+            text-align: center;
+        }
+        #inpu{
+            margin-bottom: 20px;
+        }
+        .input-email{
+            display: flex;
+            flex-direction: column;
+        
+        }
+        #inputfeid{
+            text-align: center;
+            border-radius: 10px;
+            outline: none;
+            height: 18px;
+            margin-top: 10px;
+        }
+        .para{
+            max-width: 400px;           
+            margin: 20px auto;          
+            padding: 20px;              
+             background-color: #f0f2f5; 
+            border-radius: 15px;        
+            font-size: 14px;            
+            line-height: 1.6;           
+             color: #1c1e21;            
+            text-align: start;        
+            transition: all 0.3s ease;  
+        }
+        .para p{
+            text-align: center;
+        }
+}
